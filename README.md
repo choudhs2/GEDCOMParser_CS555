@@ -1,0 +1,1 @@
+This is a project for CS555 at Stevens Institute of Technology. The purpose of it is to parse a .ged file and output the line organized in a particular way including validity of the tag itself.
