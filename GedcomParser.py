@@ -3,7 +3,7 @@
 class Tag:
     def __init__(self, line, parent):
         self.parent = parent
-        self.line = line
+        self.line = line.rstrip()
         components = line.split()
         if(len(components) == 0):
             return #skip empty lines
